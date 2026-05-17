@@ -1,0 +1,2 @@
+*bedtools.getfasta.output.fa filter=lfs diff=lfs merge=lfs -text
+5bedtools.getfasta.output.fa filter=lfs diff=lfs merge=lfs -text
